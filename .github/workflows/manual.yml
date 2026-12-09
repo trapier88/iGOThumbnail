@@ -1,18 +1,9 @@
-name: Build iGOThumbnail
-
-on:
-  workflow_dispatch:
-  push:
-    branches:
-      - main
-
-jobs:
-  build:
-    runs-on: windows-latest
-
-    steps:
+ steps:
       - name: Récupérer le code source
         uses: actions/checkout@v4
+
+      - name: Configurer MSBuild
+        uses: microsoft/setup-msbuild@v2
 
       - name: Compiler la DLL
         run: msbuild iGOThumbnail.vcxproj /p:Configuration=Release /p:Platform=x64
