@@ -1,4 +1,16 @@
- steps:
+name: Build iGOThumbnail
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
       - name: Récupérer le code source
         uses: actions/checkout@v4
 
