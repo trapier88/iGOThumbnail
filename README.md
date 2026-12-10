@@ -1,17 +1,20 @@
-# iGOThumbnail
+iGOThumbnail
+
+Miniatures iGO USERICON pour Windows 11
+
 Présentation
 
-iGOThumbnail est un petit logiciel gratuit destiné à Windows 11 (64 bits).
+iGOThumbnail est un logiciel gratuit destiné à Windows 11 (64 bits).
 
-Il permet à l'Explorateur de fichiers Windows d'afficher des miniatures pour les fichiers d'icônes iGO USERICON portant l'extension .bmp.
+Il permet à l'Explorateur de fichiers Windows d'afficher directement des miniatures pour les fichiers d'icônes iGO USERICON portant l'extension .bmp.
 
 Fonctionnalités
 
-Affichage des miniatures directement dans l'Explorateur Windows.
+Affichage des miniatures directement dans l'Explorateur de fichiers Windows.
 
 Lecture des fichiers d'icônes au format iGO.
 
-Conservation des fichiers originaux.
+Conservation des fichiers originaux, sans conversion.
 
 Installation et désinstallation à l'aide de fichiers BAT.
 
@@ -19,18 +22,24 @@ Installation
 
 Le programme est distribué gratuitement.
 
-Les instructions d'installation sont fournies avec les fichiers de distribution.
+Les instructions d'installation et de désinstallation sont fournies avec les fichiers de distribution.
 
 Développement
 
-Projet développé en C++ avec Visual Studio 2022.
+Langage : C++
 
-Architecture : Windows 64 bits.
+Environnement : Visual Studio 2022
+
+Architecture : Windows 11 64 bits
 
 Licence
 
-Ce logiciel est distribué sous licence MIT. Voir le fichier LICENSE.
+Ce logiciel est distribué sous licence MIT.
+
+Consultez le fichier LICENSE pour connaître les conditions d'utilisation.
 
 Avertissement
 
-Ce logiciel est fourni sans garantie. Son fonctionnement peut dépendre de la configuration et des paramètres de sécurité de Windows.
+Ce logiciel est fourni sans garantie.
+
+Son fonctionnement peut dépendre de la configuration et des paramètres de sécurité de Windows.
