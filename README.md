@@ -2,6 +2,8 @@ iGOThumbnail
 
 Miniatures iGO USERICON pour Windows 11
 
+![iGOThumbnail dans l’Explorateur Windows](iGOThumbnail_capture_GitHub.jpg)
+
 Présentation
 
 iGOThumbnail est un logiciel gratuit destiné à Windows 11 (64 bits).
