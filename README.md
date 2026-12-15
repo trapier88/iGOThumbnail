@@ -45,3 +45,12 @@ Avertissement
 Ce logiciel est fourni sans garantie.
 
 Son fonctionnement peut dépendre de la configuration et des paramètres de sécurité de Windows.
+
+iGOThumbnail utilise une DLL qui n'est actuellement pas signée numériquement.
+
+Sur certains ordinateurs Windows 11, le Contrôle intelligent des applications (Smart App Control) peut bloquer son chargement.
+
+Cette limitation est liée aux mécanismes de sécurité de Windows.
+
+Nous recherchons une solution gratuite permettant de faciliter la distribution du logiciel sans désactiver les protections de Windows.
+
